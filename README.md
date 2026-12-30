@@ -11,7 +11,7 @@
 
 **Data Scientist | Applied AI, ML & Analytics**
 
-I build machine learning systems and analyses that can be inspected: each project states its question, its result and what the result does not show. I hold an MSc in Data Science and Advanced Analytics from NOVA IMS and have worked at Grupo JAP since September 2026.
+I build machine learning systems and analyses that can be inspected: each project states its question, its result and what the result does not show. I hold an MSc in Data Science and Advanced Analytics from NOVA IMS, with a thesis on AI-assisted data cleaning graded 18/20, and earned four academic excellence distinctions during my bachelor's degree there. I am a Junior Business Developer at Grupo JAP.
 
 **[Portfolio](https://diogo-andrade-portfolio.dcsgandrade.workers.dev)** · **[LinkedIn](https://www.linkedin.com/in/diogo-andrade-342423230/)**
 
@@ -20,7 +20,7 @@ I build machine learning systems and analyses that can be inspected: each projec
 <a href="https://github.com/DiogoGAndrade/Agentic-Data-Wrangling"><img align="left" width="420" src="assets/projects/Agentic-Data-Wrangling.png" alt="Agentic Data Wrangling: 0 losses in 96 comparisons with no cleaning on the hardest datasets"></a>
 
 **[Agentic Data Wrangling](https://github.com/DiogoGAndrade/Agentic-Data-Wrangling)** · Master's thesis<br>
-A local language model proposes a data-cleaning plan and fixed rules decide what runs. On the hardest datasets, no comparison was meaningfully worse than no cleaning, and a 3B model matched a 14B one.
+A local language model proposes a data-cleaning plan and fixed rules decide what runs. On the hardest datasets, none of 96 comparisons was meaningfully worse than no cleaning. Graded 18/20.
 
 `Offline evaluation, nine datasets` · [Static walkthrough](https://diogogandrade.github.io/Agentic-Data-Wrangling-Demonstration/) · [Case study](https://diogo-andrade-portfolio.dcsgandrade.workers.dev/projects/agentic-data-wrangling/)
 
@@ -75,8 +75,8 @@ Finds players with a similar style and tests whether the answer holds. Players w
 
 | | |
 |---|---|
-| **Experience** | Grupo JAP, since September 2026<br>Data Analytics Consultant, Junior Data Consulting (NOVA IMS Junior Enterprise), 2023 to 2024 |
-| **Education** | MSc in Data Science and Advanced Analytics, Business Analytics specialisation, NOVA IMS, 2026<br>BSc in Information Management, NOVA IMS, 2024 |
+| **Experience** | Junior Business Developer, Grupo JAP, since September 2026<br>Data Analytics Consultant, Junior Data Consulting (NOVA IMS Junior Enterprise), 2023 to 2024 |
+| **Education** | MSc in Data Science and Advanced Analytics, Business Analytics specialisation, NOVA IMS, 2026. Thesis graded 18/20<br>BSc in Information Management, NOVA IMS, 2024 |
 | **Distinctions** | Four NOVA IMS academic excellence distinctions: entry year, and first, second and third years |
 
 ## What I work with, and where to see it
