@@ -22,7 +22,7 @@ I build machine learning systems and analyses that can be inspected: each projec
 **[Agentic Data Wrangling](https://github.com/DiogoGAndrade/Agentic-Data-Wrangling)** · Master's thesis<br>
 A local language model proposes a data-cleaning plan and fixed rules decide what runs. On the hardest datasets, no comparison was meaningfully worse than no cleaning, and a 3B model matched a 14B one.
 
-`Public datasets` · [Static walkthrough](https://diogogandrade.github.io/Agentic-Data-Wrangling-Demonstration/) · [Case study](https://diogo-andrade-portfolio.dcsgandrade.workers.dev/projects/agentic-data-wrangling/)
+`Offline evaluation, nine datasets` · [Static walkthrough](https://diogogandrade.github.io/Agentic-Data-Wrangling-Demonstration/) · [Case study](https://diogo-andrade-portfolio.dcsgandrade.workers.dev/projects/agentic-data-wrangling/)
 
 <br clear="all"><br>
 
